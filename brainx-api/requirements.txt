@@ -3,11 +3,11 @@ attrs==26.1.0
 boto3==1.43.103
 channels==4.3.2
 channels-redis==4.3.0
-Django==6.1.1
+Django==6.1.4
 django-cors-headers==4.9.0
 django-environ==0.14.0
 django-storages[s3]==1.14.6
-djangorestframework==3.18.1
+djangorestframework==3.18.2
 djangorestframework_simplejwt==5.5.1
 drf-spectacular==0.30.0
 inflection==0.5.1
